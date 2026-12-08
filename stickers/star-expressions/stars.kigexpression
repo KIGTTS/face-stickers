@@ -1,0 +1,22 @@
+{
+  "version": 1,
+  "effects": [
+    {
+      "id": "starry",
+      "name": "星光表情",
+      "blurFace": false,
+      "layers": [
+        {
+          "svg": "<svg xmlns=\"http://www.w3.org/2000/svg\" viewBox=\"0 0 320 320\"><path d=\"M160 18Q181 132 301 160Q181 188 160 302Q139 188 19 160Q139 132 160 18Z\" fill=\"#ffe183\" stroke=\"#68452e\" stroke-width=\"14\" stroke-linejoin=\"round\"/></svg>",
+          "anchor": "LEFT_EYE",
+          "scale": 0.36
+        },
+        {
+          "svg": "<svg xmlns=\"http://www.w3.org/2000/svg\" viewBox=\"0 0 320 320\"><path d=\"M160 18Q181 132 301 160Q181 188 160 302Q139 188 19 160Q139 132 160 18Z\" fill=\"#ffe183\" stroke=\"#68452e\" stroke-width=\"14\" stroke-linejoin=\"round\"/></svg>",
+          "anchor": "RIGHT_EYE",
+          "scale": 0.36
+        }
+      ]
+    }
+  ]
+}
